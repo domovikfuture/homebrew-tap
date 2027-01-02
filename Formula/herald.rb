@@ -8,7 +8,7 @@
 class Herald < Formula
   desc "Orchestrator daemon and CLI that runs Antigravity coding agents"
   homepage "https://github.com/domovikfuture/antigravity-herald"
-  version "0.21.0"
+  version "0.22.0"
   license "MIT"
 
   # One archive per platform, from the Release of this version. Homebrew takes
@@ -17,17 +17,17 @@ class Herald < Formula
   # herald-<platform>/ — the executable and, next to it, the examples/ that
   # `herald init` reads.
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/domovikfuture/antigravity-herald/releases/download/v0.21.0/herald-darwin-arm64.zip"
-    sha256 "64b95d05487b7e07b85b482c102b10d1d2b3ccf16925fd03e2e3da32f2b75769"
+    url "https://github.com/domovikfuture/antigravity-herald/releases/download/v0.22.0/herald-darwin-arm64.zip"
+    sha256 "ced30418e00cc6c9891020bdb2d753437a3169b0d2b7a4a1ce4dc2e433f3a8bb"
   elsif OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/domovikfuture/antigravity-herald/releases/download/v0.21.0/herald-darwin-x64.zip"
-    sha256 "c69831379ae6b00442d95c5bd94be15bea360173773a7aa12333633967f5ba4e"
+    url "https://github.com/domovikfuture/antigravity-herald/releases/download/v0.22.0/herald-darwin-x64.zip"
+    sha256 "1a534834c7d3d21c2033978d5b1fdc9641631c2e68b18303de7c01e857849d58"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/domovikfuture/antigravity-herald/releases/download/v0.21.0/herald-linux-arm64.tar.gz"
-    sha256 "d72041ef8503f3cc8824b0d22156924072bbaa45a56b21101130dded1c4efae7"
+    url "https://github.com/domovikfuture/antigravity-herald/releases/download/v0.22.0/herald-linux-arm64.tar.gz"
+    sha256 "60a57cc7bab5f955db9705c0f9d8eb3d881716a991e5a7030ba4592b04d1cdce"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/domovikfuture/antigravity-herald/releases/download/v0.21.0/herald-linux-x64.tar.gz"
-    sha256 "9bfe6ded47910f35852c25f545e08a4fb6ba7c02e0404ac59e26c3b9aae4bfb2"
+    url "https://github.com/domovikfuture/antigravity-herald/releases/download/v0.22.0/herald-linux-x64.tar.gz"
+    sha256 "8e733c2183febe5fd71420d2d3ddfba436fd06bf1e6b744f44fc15477ab53ddd"
   else
     odie "herald is built for macOS and Linux on arm64 and x86_64 only"
   end
